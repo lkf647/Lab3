@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        body {
+            font-family: "Microsoft Yahei", sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        caption {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eaeaea;
+            font-weight: bold;
+        }
+        .icon {
+            margin-right: 6px;
+        }
+        .photo-box {
+            text-align: center;
+        }
+        .self-eval {
+            min-height: 120px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>个人简历</caption>
+        <!-- 基本信息行 -->
+        <tr>
+            <th><span class="icon">👤</span>姓名</th>
+            <td>卢凯方</td>
+            <th>性别</th>
+            <td>男</td>
+            <th>年龄</th>
+            <td>21</td>
+            <td rowspan="3" class="photo-box">照片<br><img src="https://picsum.photos/200" alt="我的照片" 
+         style="width: 50px; height: 50px;"></td>
+        </tr>
+        <tr>
+            <th>籍贯</th>
+            <td>山东菏泽</td>
+            <th>联系电话</th>
+            <td>8888888888</td>
+            <th>电子邮箱</th>
+            <td>8888888888</td>
+        </tr>
+        <tr>
+            <th>学历</th>
+            <td>本科</td>
+            <th>健康状况</th>
+            <td>健康</td>
+            <th>婚姻状况</th>
+            <td>未婚</td>
+        </tr>
+        <!-- 求职意向（列合并） -->
+        <tr>
+            <th><span class="icon">💼</span>求职意向</th>
+            <td colspan="2">网络工程</td>
+            <th>专业</th>
+            <td colspan="2">计算机科学与技术</td>
+            <th>毕业院校</th>
+            <td>烟台理工</td>
+        </tr>
+        <!-- 技能证书 -->
+        <tr>
+            <th><span class="icon">📜</span>技能证书</th>
+            <td colspan="6">全国计算机二级 英语四级 华为 / 思科认证 软考初级</td>
+        </tr>
+        <!-- 个人特长与爱好 -->
+        <tr>
+            <th>个人特长与爱好</th>
+            <td colspan="6">熟练使用 Python/HTML/CSS 进行简单开发，掌握路由器、交换机基础配置，擅长文档排版与数据可视化</td>
+        </tr>
+        <!-- 项目经历 -->
+        <tr>
+            <th>项目经历</th>
+            <td colspan="6">无</td>
+        </tr>
+        <!-- 自我评价 -->
+        <tr>
+            <th>自我评价</th>
+            <td colspan="6" class="self-eval">
+                本人性格开朗踏实，责任心强，具备良好的沟通协调能力与团队协作意识。作为计算机科学与技术（网络工程方向）本科生，系统掌握了计算机网络原理、路由交换技术、前端开发等核心知识，能独立完成局域网规划部署与基础网页开发。曾参与校园局域网项目与个人简历网站开发，在实践中锻炼了问题排查与需求实现能力，熟练使用 Packet Tracer、VS Code 等工具。具备较强的自主学习能力，乐于钻研新技术，能快速适应新环境与新挑战。对待工作严谨细致，追求高效与质量，期待能在相关岗位上发挥专业所长，与团队共同成长，为企业创造价值。
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
